@@ -18,5 +18,5 @@ Do atendimento à operação interna, transformamos tarefas manuais em processos
 
 ## Contato
 
-- Instagram: **@nojax**
-- E-mail: **seuemail@dominio.com**
+- Instagram: **@nojaxdigital**
+- E-mail: **contato@nojaxdigital.com.br**
