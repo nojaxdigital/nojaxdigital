@@ -1,16 +1,22 @@
-## Hi there 👋
+# Nojax
 
-<!--
-**nojaxdigital/nojaxdigital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Criamos automações, integrações e sistemas sob medida para empresas que querem escalar.**
 
-Here are some ideas to get you started:
+Do atendimento à operação interna, transformamos tarefas manuais em processos inteligentes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Especialidades
+
+- Automação com n8n
+- Integração de sistemas
+- Fluxos com inteligência artificial
+- Atendimento automatizado
+- Automação comercial e operacional
+
+## Stack
+
+`n8n` `OpenAI` `APIs` `Webhooks` `WhatsApp` `CRM` `Google Sheets`
+
+## Contato
+
+- Instagram: **@nojax**
+- E-mail: **seuemail@dominio.com**
